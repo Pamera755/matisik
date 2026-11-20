@@ -25,6 +25,12 @@ namespace ConsoleBank
             int countDays;
             string temp;
 
+            //оформление
+            Console.Title = "Бaнковская задача";
+            Console.ForegroundColor = ConsoleColor.DarkMagenta;
+            Console.BackgroundColor = ConsoleColor.DarkBlue;
+            Console.Clear();
+
             //Ввод исходных данных с клавиатуры
             Console.Write("Введите сумму вклада: ");    //Вывод на экран
             temp = Console.ReadLine();     //Получение данных с клавитуры с нажатием Enter

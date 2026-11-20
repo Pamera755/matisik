@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("project_yarik_mdk")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+f04852b4b0fd0cf9860a633fde442a21c2a5ca2a")]
 [assembly: System.Reflection.AssemblyProductAttribute("project_yarik_mdk")]
 [assembly: System.Reflection.AssemblyTitleAttribute("project_yarik_mdk")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

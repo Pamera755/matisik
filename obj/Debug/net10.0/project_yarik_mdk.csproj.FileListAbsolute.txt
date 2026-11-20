@@ -1,0 +1,16 @@
+C:\Matisik\project_yarik_mdk\project_yarik_mdk\bin\Debug\net10.0\project_yarik_mdk.exe
+C:\Matisik\project_yarik_mdk\project_yarik_mdk\bin\Debug\net10.0\project_yarik_mdk.deps.json
+C:\Matisik\project_yarik_mdk\project_yarik_mdk\bin\Debug\net10.0\project_yarik_mdk.runtimeconfig.json
+C:\Matisik\project_yarik_mdk\project_yarik_mdk\bin\Debug\net10.0\project_yarik_mdk.runtimeconfig.dev.json
+C:\Matisik\project_yarik_mdk\project_yarik_mdk\bin\Debug\net10.0\project_yarik_mdk.dll
+C:\Matisik\project_yarik_mdk\project_yarik_mdk\bin\Debug\net10.0\project_yarik_mdk.pdb
+C:\Matisik\project_yarik_mdk\project_yarik_mdk\obj\Debug\net10.0\project_yarik_mdk.GeneratedMSBuildEditorConfig.editorconfig
+C:\Matisik\project_yarik_mdk\project_yarik_mdk\obj\Debug\net10.0\project_yarik_mdk.AssemblyInfoInputs.cache
+C:\Matisik\project_yarik_mdk\project_yarik_mdk\obj\Debug\net10.0\project_yarik_mdk.AssemblyInfo.cs
+C:\Matisik\project_yarik_mdk\project_yarik_mdk\obj\Debug\net10.0\project_yarik_mdk.csproj.CoreCompileInputs.cache
+C:\Matisik\project_yarik_mdk\project_yarik_mdk\obj\Debug\net10.0\project_yarik_mdk.dll
+C:\Matisik\project_yarik_mdk\project_yarik_mdk\obj\Debug\net10.0\refint\project_yarik_mdk.dll
+C:\Matisik\project_yarik_mdk\project_yarik_mdk\obj\Debug\net10.0\project_yarik_mdk.pdb
+C:\Matisik\project_yarik_mdk\project_yarik_mdk\obj\Debug\net10.0\project_yarik_mdk.genruntimeconfig.cache
+C:\Matisik\project_yarik_mdk\project_yarik_mdk\obj\Debug\net10.0\ref\project_yarik_mdk.dll
+C:\Matisik\project_yarik_mdk\project_yarik_mdk\obj\Debug\net10.0\project_.79BD0382.Up2Date
